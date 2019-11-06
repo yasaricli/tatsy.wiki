@@ -54,7 +54,7 @@ Status Code: `201`
 #### `getAll`
 Request:
 ```bash
-curl -X GET http://localhost:3000/api/articles/
+curl -X GET http://localhost:3000/api/books/
 ```
 
 Response:
@@ -79,7 +79,7 @@ Response:
 #### `get`
 Request:
 ```bash
-curl -X GET http://localhost:3000/api/articles/LrcEYNojn5N7NPRdo
+curl -X GET http://localhost:3000/api/books/LrcEYNojn5N7NPRdo
 ```
 
 Response:
@@ -97,7 +97,7 @@ Response:
 #### `put`
 Request:
 ```bash
-curl -X PUT http://localhost:3000/api/articles/LrcEYNojn5N7NPRdo -d "title=Tatilsepeti" -d "author=İlhan"
+curl -X PUT http://localhost:3000/api/books/LrcEYNojn5N7NPRdo -d "title=Tatilsepeti" -d "author=İlhan"
 ```
 
 Response:
@@ -115,7 +115,7 @@ Response:
 #### `delete`
 Request:
 ```bash
-curl -X DELETE http://localhost:3000/api/articles/LrcEYNojn5N7NPRdo
+curl -X DELETE http://localhost:3000/api/books/LrcEYNojn5N7NPRdo
 ```
 
 Response:
