@@ -4,4 +4,8 @@ This is the guide for using Tatsy, a JavaScript platform for developing api appl
 
 <h2 id="quickstart">Quick start</h2>
 
-<h3 id="contributing">Contributing</h3>
+[[Basic started|Basic-started]]
+
+[[Collections|collections]]
+
+[[Environment Variables|Environment-variables]]
