@@ -28,3 +28,102 @@ Tatsy.Collection('books', {
 ```
 
 and then just run **yarn start** and go to http://localhost:3000/api/books.
+
+**Sample requests and responses for each endpoint are included below:**
+
+#### `post`
+Request:
+```bash
+curl -X POST http://localhost:3000/api/books -d "title=Tatilsepeti" -d "author=Yaşar İçli"
+```
+
+Response:
+
+Status Code: `201`
+```json
+{
+  "status": "success",
+  "data": {
+    "_id": "LrcEYNojn5N7NPRdo",
+    "title": "Tatilsepeti",
+    "author": "Yaşar İçli"
+  }
+}
+```
+
+#### `getAll`
+Request:
+```bash
+curl -X GET http://localhost:3000/api/articles/
+```
+
+Response:
+```json
+{
+  "status": "success",
+  "data": [
+    {
+      "_id": "LrcEYNojn5N7NPRdo",
+      "title": "Tatilsepeti",
+      "author": "Yaşar İçli",
+    },
+    {
+      "_id": "7F89EFivTnAcPMcY5",
+      "title": "Tatilsepeti",
+      "author": "Can",
+    }
+  ]
+}
+```
+
+#### `get`
+Request:
+```bash
+curl -X GET http://localhost:3000/api/articles/LrcEYNojn5N7NPRdo
+```
+
+Response:
+```json
+{
+  "status": "success",
+  "data": {
+    "_id": "LrcEYNojn5N7NPRdo",
+    "title": "Tatilsepeti",
+    "author": "Yaşar İçli",
+  }
+}
+```
+
+#### `put`
+Request:
+```bash
+curl -X PUT http://localhost:3000/api/articles/LrcEYNojn5N7NPRdo -d "title=Tatilsepeti" -d "author=İlhan"
+```
+
+Response:
+```json
+{
+  "status": "success",
+  "data": {
+    "_id": "LrcEYNojn5N7NPRdo",
+    "title": "Tatilsepeti",
+    "author": "İlhan"
+  }
+}
+```
+
+#### `delete`
+Request:
+```bash
+curl -X DELETE http://localhost:3000/api/articles/LrcEYNojn5N7NPRdo
+```
+
+Response:
+```json
+{
+  "status": "success",
+  "data": {
+    "message": "Item removed"
+  }
+}
+```
