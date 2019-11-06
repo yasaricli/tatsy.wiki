@@ -27,4 +27,4 @@ MongoDB server URL. Give a fully qualified URL (or comma-separated list of URLs)
 ## ROOT_URL
 (Config.rootUrl)
 
-Used to generate URLs to your application by, among others, the accounts package. Provide a full URL to your application like this: `ROOT_URL="https://www.myapp.com"`. 
+Provide a full URL to your application like this: `ROOT_URL="https://www.myapp.com"`. 
