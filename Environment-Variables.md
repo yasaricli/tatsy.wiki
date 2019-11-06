@@ -23,3 +23,8 @@ MongoDB server oplog URL. If you're using a replica set (which you should), cons
 **(Config.oplogUrl)**
 
 MongoDB server URL. Give a fully qualified URL (or comma-separated list of URLs) like `MONGO_URL="mongodb://user:password@myserver.com:10139"`. For more information see the [MongoDB docs](https://docs.mongodb.com/manual/reference/connection-string/).
+
+## ROOT_URL
+(Config.rootUrl)
+
+Used to generate URLs to your application by, among others, the accounts package. Provide a full URL to your application like this: `ROOT_URL="https://www.myapp.com"`. 
