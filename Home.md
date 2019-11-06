@@ -1,1 +1,7 @@
-Welcome to the tatsy wiki!
+This is the guide for using Tatsy, a JavaScript platform for developing api applications.
+
+<h2 id="what-is-meteor">What is Tatsy?</h2>
+
+<h2 id="quickstart">Quick start</h2>
+
+<h3 id="contributing">Contributing</h3>
