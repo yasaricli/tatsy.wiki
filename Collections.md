@@ -1,1 +1,1 @@
-Documentation on how to use Tatsy database collections.
+Documentation on how to use **Tatsy** database collections.
