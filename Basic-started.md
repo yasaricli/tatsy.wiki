@@ -1,5 +1,3 @@
-# Basic started
-
 Install it in your project:
 
     yarn add tatsy
