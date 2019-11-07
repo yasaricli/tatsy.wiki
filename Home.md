@@ -6,8 +6,14 @@ This is the guide for using Tatsy, a JavaScript platform for developing api appl
 
 [[Basic started|Basic-started]]
 
-[[Deployment|Deployment]] (How to deploy, run your Tatsy app in production.)
+[[Deployment|Deployment]]
 
-[[Collections|collections]] (Documentation on how to use Tatsy database collections.)
+(How to deploy, run your Tatsy app in production.)
 
-[[Environment Variables|Environment-variables]] (Here’s a list of the environment variables you can provide to your application.)
+[[Collections|collections]]
+
+(Documentation on how to use Tatsy database collections.)
+
+[[Environment Variables|Environment-variables]]
+
+(Here’s a list of the environment variables you can provide to your application.)
