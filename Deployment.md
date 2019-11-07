@@ -42,7 +42,12 @@ config.json
 {
   "name" : "api",
   "script" : "main.js",
-  "cwd" : "./tatsy"
+  "cwd" : "./tatsy",
+  "env": {
+    "NODE_ENV": "production",
+    "MONGO_URL": "mongodb://127.0.0.1:27017/test",
+    "ROOT_URL": "https://api.example.com",
+  }
 }
 ```
 
