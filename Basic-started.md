@@ -7,7 +7,8 @@ and add a script to your **package.json** like this:
 ```JS
 {
   "scripts": {
-    "start": "tatsy",
+    "start": "tatsy --start",
+    "build": "tatsy --build"
   }
 }
 ```
