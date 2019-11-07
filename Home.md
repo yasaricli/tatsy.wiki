@@ -6,6 +6,8 @@ This is the guide for using Tatsy, a JavaScript platform for developing api appl
 
 [[Basic started|Basic-started]]
 
+[[Deployment|Deployment]]
+
 [[Collections|collections]]
 
 [[Environment Variables|Environment-variables]]
